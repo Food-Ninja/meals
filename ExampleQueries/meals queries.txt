@@ -2,7 +2,7 @@ meals queries
 
 -------------query for motion
 
-prefix meals: <http://www.ease-crc.org/ont/meals#>
+prefix meals: <http://purl.org/meals#>
 prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 prefix owl: <http://www.w3.org/2002/07/owl#>
 
@@ -16,7 +16,7 @@ select ?motion where {
 --------------query for tool
 
 
-prefix meals: <http://www.ease-crc.org/ont/meals#>
+prefix meals: <http://purl.org/meals#>
 prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 prefix owl: <http://www.w3.org/2002/07/owl#>
 prefix SOMA: <http://www.ease-crc.org/ont/SOMA.owl#>
